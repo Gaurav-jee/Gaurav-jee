@@ -19,7 +19,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/gauravjee14" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="gauravjee14" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/gaurav-jee-380692164/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gaurav-jee" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/gaurav-jee/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gaurav-jee" height="30" width="40" /></a>
 <a href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/googlescholar.svg" alt="Google Scholar" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/19662841" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="19662841" height="30" width="40" /></a>
 <a href="https://www.kaggle.com/gauravjee" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="gauravjee" height="30" width="40" /></a>
